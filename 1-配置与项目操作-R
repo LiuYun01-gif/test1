@@ -1,0 +1,59 @@
+##设置名+邮箱
+32317@▒▒▒▒ MINGW64 ~/Desktop
+$ git config --global user.name liuy
+
+32317@▒▒▒▒ MINGW64 ~/Desktop
+$ git config --global user.email 3204599519@qq.com
+
+
+
+#初始化
+git clone (github项目网址，嫖他人)
+git init [在新建文件夹内创建]
+
+#提交到暂存区
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git add .
+#提交
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git commit -m "p1-over"
+[master (root-commit) bf24296] p1-over
+ 1 file changed, 1 insertion(+)
+ create mode 100644 p1.py
+#查看
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git log
+commit bf2429697ec5cf79a1f6dfa38c452c80fc0317b0 (HEAD -> master)
+Author: liuy <3204599519@qq.com>
+Date:   Sat Mar 7 12:10:03 2026 +0800
+
+    p1-over
+
+#恢复
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git checkout HEAD p1.py
+Updated 1 path from e354a21
+
+#提交指定文件
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git add p2.py
+
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git commit -m "p2-over"
+[master 6ce38f2] p2-over
+ 1 file changed, 1 insertion(+)
+ create mode 100644 p2.py
+
+32317@▒▒▒▒ MINGW64 ~/Desktop/git-test (master)
+$ git log
+commit 6ce38f234988fa720f422903fb6d0e6fa9e7c968 (HEAD -> master)
+Author: liuy <3204599519@qq.com>
+Date:   Sat Mar 7 12:16:05 2026 +0800
+
+    p2-over
+
+commit bf2429697ec5cf79a1f6dfa38c452c80fc0317b0
+Author: liuy <3204599519@qq.com>
+Date:   Sat Mar 7 12:10:03 2026 +0800
+
+    p1-over
